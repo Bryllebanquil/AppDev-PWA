@@ -1,0 +1,220 @@
+.page {
+  min-height: 100vh;
+  background: #edf2f7;
+}
+
+.app-header {
+  min-height: 104px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 18px 24px;
+  color: #fff;
+  background: #173b73;
+  border-bottom: 5px solid #f0c33c;
+  text-align: center;
+}
+
+.app-header.compact { min-height: 78px; }
+
+.brand-mark {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border: 2px solid #f0c33c;
+  border-radius: 50%;
+  font-weight: 800;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.country, .agency { margin: 0; }
+.country { font-size: 12px; text-transform: uppercase; letter-spacing: 1.2px; }
+.agency { margin-top: 3px; font-size: 20px; font-weight: 800; letter-spacing: 1px; }
+
+.intro-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.intro-card {
+  width: min(720px, calc(100% - 32px));
+  margin: 32px auto;
+  padding: 38px;
+  background: #fff;
+  border: 1px solid #dce3ec;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(23, 59, 115, 0.08);
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #2d63a5;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.1px;
+}
+
+.intro-card h1, .form-card h1 {
+  margin: 0;
+  color: #173b73;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.instruction {
+  max-width: 560px;
+  margin: 10px auto 24px;
+  color: #5d6878;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.steps li {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #e2e7ee;
+  border-radius: 8px;
+  color: #384658;
+  background: #f8fafc;
+  font-size: 14px;
+}
+
+.step-number {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  color: #fff;
+  background: #2d63a5;
+  font-weight: 800;
+}
+
+.primary-button {
+  min-height: 46px;
+  padding: 10px 22px;
+  border: 0;
+  border-radius: 7px;
+  color: #fff;
+  background: #173b73;
+  font-weight: 800;
+}
+
+.primary-button:hover { background: #20528e; }
+.primary-button:focus-visible, .back-button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid rgba(240, 195, 60, 0.75);
+  outline-offset: 2px;
+}
+
+.form-page { padding-bottom: 40px; }
+
+.form-card {
+  width: min(900px, calc(100% - 32px));
+  margin: 24px auto 0;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #dce3ec;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(23, 59, 115, 0.08);
+}
+
+.back-button {
+  margin: 0 0 16px;
+  padding: 7px 0;
+  border: 0;
+  color: #2d63a5;
+  background: transparent;
+  font-weight: 800;
+}
+
+fieldset {
+  margin: 24px 0 0;
+  padding: 20px;
+  border: 1px solid #dde4ed;
+  border-radius: 8px;
+}
+
+legend {
+  padding: 0 8px;
+  color: #173b73;
+  font-weight: 800;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.form-grid label {
+  display: grid;
+  gap: 7px;
+  color: #364457;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.form-grid label > span { color: #b42318; }
+
+.form-grid input, .form-grid select {
+  width: 100%;
+  height: 44px;
+  border: 1px solid #cbd4df;
+  border-radius: 6px;
+  padding: 8px 10px;
+  color: #18243a;
+  background: #fff;
+}
+
+.form-grid input[aria-invalid="true"], .form-grid select[aria-invalid="true"] {
+  border-color: #b42318;
+}
+
+.form-grid small { color: #b42318; font-weight: 600; }
+.full-width { grid-column: 1 / -1; }
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 18px;
+}
+
+.success-message {
+  margin-top: 18px;
+  padding: 12px 14px;
+  border: 1px solid #87c49a;
+  border-radius: 7px;
+  color: #27643a;
+  background: #edf8f0;
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .app-header { justify-content: flex-start; text-align: left; }
+  .brand-mark { width: 52px; height: 52px; }
+  .agency { font-size: 15px; }
+  .intro-card, .form-card { width: calc(100% - 24px); padding: 22px 16px; }
+  .intro-card h1, .form-card h1 { font-size: 24px; }
+  .steps, .form-grid { grid-template-columns: 1fr; }
+  .full-width { grid-column: auto; }
+  fieldset { padding: 16px 12px; }
+  .form-actions .primary-button { width: 100%; }
+}
